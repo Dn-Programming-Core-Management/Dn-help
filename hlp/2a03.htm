@@ -19,15 +19,17 @@
         <img id="img" src="img/chip_2A07.png"
         alt="Picture of the 2A07 chip" height="100px"/>
         <div class="footer">
-            Image: <a href="https://www.nesdev.org/wiki/File:CPU%3DRP2A07_7C4_39.jpg" target="new">Loglow</a></div>
+            Image:
+            <a href="https://www.nesdev.org/wiki/File:CPU%3DRP2A07_7C4_39.jpg" target="new">
+                Loglow</a></div>
     </div>
 
     <p class="heading">About</p>
 
     <p class="text">
         This is the sound generator found inside the NES CPU. The NTSC version
-        (America/Japan) is named 2A03 and the PAL version (europe) is named 
-        2A07. The main difference between the chips is that NTSC version runs 
+        (America/Japan) is named 2A03 and the PAL version (europe) is named
+        2A07. The main difference between the chips is that NTSC version runs
         at 1.79 MHz while PAL runs at 1.66 MHz.</p>
 
     <p class="text">
@@ -41,16 +43,16 @@
 
     <ul class="text">
         <li><b>Pulse 1 and 2</b><br />
-            Produces pulse waves with four duty lengths (12.5%, 25%, 50% and 
-            25% inverted). These channels have a hardware sweep unit that can 
+            Produces pulse waves with four duty lengths (12.5%, 25%, 50% and
+            25% inverted). These channels have a hardware sweep unit that can
             be accessed by
-            <a href="effect_list.htm#HardwareSweepUp">H and I effects</a>. 
+            <a href="effect_list.htm#HardwareSweepUp">H and I effects</a>.
             These channels also have a hardware volume envelope, accesible with <a href="effect_list.htm#Volume2A03LengthCounter">Exx effects.</a>
             <br />
             <br />
-            <i>Note:</i> There is a hardware quirk that resets the duty phase 
-            when the high byte of the freqency registers are written, this can 
-            be heard as a pop and might be noticable when using vibrato or 
+            <i>Note:</i> There is a hardware quirk that resets the duty phase
+            when the high byte of the freqency registers are written, this can
+            be heard as a pop and might be noticable when using vibrato or
             pitch slides across those frequencies.
             <br />
             <br />
@@ -87,7 +89,8 @@
             The volume level
             of triangle and noise channels will be affected by the DPCM channel,
             due to the way the sound is mixed in the hardware.
-            More info is available on the bottom of this page.
+            More info is available on <a href="#DPCMSampleDelta">
+                the bottom of this page</a>.
         </p>
     </td></tr></table>
 
@@ -168,14 +171,11 @@
         <IMG id="IMG2" style="FONT-SIZE: 10pt" src="img/inst_dpcm.png" alt=""></p>
 
     <p class="text">
-        This tab is used to assign samples for the DPCM channel, it
-        does not affect any other channel. Assigned samples are samples assigned in
-        the selected instrument while loaded samples are global for all instruments.</p>
 
     <ul class="text">
         <li>
             <b>Load</b><br />
-            Load samples from files, the default file extension for DPCM files 
+            Load samples from files, the default file extension for DPCM files
             is &#39;.dmc&#39;.<br />
             The format must be 1-bit delta PCM and the maximum size is 4081
             bytes.
@@ -322,25 +322,23 @@
         </tr>
     </table>
 
-    <p class="text"><a href="https://www.nesdev.org/wiki/APU_DMC#Pitch_table" target="new">Reference.</a></p>
+    <p class="text">
+        Reference:
+        <a href="https://www.nesdev.org/wiki/APU_DMC#Pitch_table" target="new">
+            https://www.nesdev.org/wiki/APU_DMC#Pitch_table</a></p>
+    <p class="text"><b><a name="DPCMSampleDelta">DPCM sample offset</a></b></p>
 
-    <table class="noteFrame" cellpadding="5px">
-        <tr>
-            <td>
-                <p class="text">
-                    <b>Note:</b>
-                    Playing a DPCM sample may decrease the volume level of triangle and noise
-                    due to nonlinear distortion. If full volume isn&#39;t restored after the
-                    sample is finished, use a note stop or a Z00-effect in the DPCM channel to
-                    restore it. You can use the <a href="menus.htm#Tracker">Tracker/Display DPCM</a>
-                    option to display the current value of the DPCM delta counter,
-                    a higher value results in lower volume output. Likewise, you can use the Zxx
-                    effect to get some additional control of volume on the triangle and noise
-                    channels.
-                </p>
-            </td>
-        </tr>
-    </table>
+
+    <p class="text">
+        Playing a DPCM sample may decrease the volume level of triangle and
+        noise due to nonlinear distortion. If full volume isn&#39;t restored
+        after the sample is finished, use a note stop or a Z00-effect in the
+        DPCM channel to restore it.<br />
+        You can use the <a href="menu_view.htm">View/Register State</a>
+        option to view the current value of the DPCM delta counter in the
+        register view, a higher value results in lower volume output. Likewise,
+        you can use the Zxx effect to get some additional control of volume on
+        the triangle and noise channels.</p>
 
     <hr />
     <span class="footer">Back to <a href="sound_overview.htm">sound hardware</a> &middot; <a href="main_index.htm">main index</a></span>
