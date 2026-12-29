@@ -216,12 +216,20 @@
     <None Include="groove_settings.htm">
       <Filter>HTML Help Topics\Interface</Filter>
     </None>
+    <None Include="compile-chm.bat">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="license.htm" />
+    <None Include="update-htm-templates.bat">
+      <Filter>Source Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="Dn-FamiTracker.hhp">
       <Filter>HTML Help Files</Filter>
     </CustomBuild>
     <CustomBuild Include="changelog-template.htm" />
+    <CustomBuild Include="license-template.htm" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="img\bookmark_manager.png">
