@@ -6,11 +6,11 @@ Written by D.P.C.M.
 
 Version 0.5.3.9
 
-Last updated: 2026-05-29
+Last updated: 2026-12-30
 
 ---
 
-## Unreleased - 2026-05-29
+## Unreleased - 2026-12-30
 
 ### Breaking changes
 
@@ -18,12 +18,13 @@ Last updated: 2026-05-29
 
 ### Important changes
 
-- ...
+- Replace famitracker.org Discord invite with NESdev Discord invite (@Gumball2415 #21)
 
 ### Improvements
 
 - Add more information on appearance configuration (@Nemo55aa #18)
 - Clarify detail about module mixer and configuration settings (@Gumball2415 #19)
+- Minor whitespace and grammar edits (@Gumball2415 #21)
 
 ### Bug fixes
 
@@ -31,7 +32,8 @@ Last updated: 2026-05-29
 
 ### Internal
 
-- ...
+- Bump Dn-help project platform toolset to v145 (@Gumball2415 #21)
+- Refactor template page building (@Gumball2415 #21)
 
 
 
