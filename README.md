@@ -17,7 +17,9 @@ As such it is best to consider this repository a "development" build of the help
 
 ## Contributing
 
-All contributions are welcome, feel free to submit pull requests, or submit suggestions/code bugs/improvements in the issue tracker. Alternatively, contact a Dn-FamiTracker contributor in the Famitracker.org Discord Server.
+All contributions are welcome, feel free to submit pull requests, or submit suggestions/code bugs/improvements in the issue tracker.
+
+For more information, see the [contribution guidelines of the main repository](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker/blob/main/CONTRIBUTING.md).
 
 ## License
 
