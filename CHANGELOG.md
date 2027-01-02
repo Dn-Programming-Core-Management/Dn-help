@@ -4,17 +4,13 @@ Change Log
 
 Written by D.P.C.M.
 
-Version 0.5.3.9
+Version 0.6.0
 
-Last updated: 2026-12-30
+Last updated: 2027-01-02
 
 ---
 
-## Unreleased - 2026-12-30
-
-### Breaking changes
-
-- ...
+## Release 0.6.0 - 2027-01-02
 
 ### Important changes
 
@@ -25,15 +21,23 @@ Last updated: 2026-12-30
 - Add more information on appearance configuration (@Nemo55aa #18)
 - Clarify detail about module mixer and configuration settings (@Gumball2415 #19)
 - Minor whitespace and grammar edits (@Gumball2415 #21)
+- Update default VRC7 patchset name to Nuke.YTK's (@Gumball2415 #21)
+- Convert noteframe to section in DPCM sample offset section (@Gumball2415 #21)
+- Add link to Sxx command in Triangle linear counter command (@Gumball2415 #21)
+- Specify where mentioned pitch bars can be found (@Gumball2415 #22)
+- Add more intra-links to other pages (@Gumball2415 #22)
 
 ### Bug fixes
 
-- ...
+- Fix link to DPCM delta counter view (@Gumball2415 #21)
+- Clarify VRC7 "hardware" as patch ROM (@Gumball2415 #22)
+- Fix wording for chip/channel toggle settings (@Gumball2415 #22)
 
 ### Internal
 
 - Bump Dn-help project platform toolset to v145 (@Gumball2415 #21)
 - Refactor template page building (@Gumball2415 #21)
+- Link to main repository's contribution guidelines (@Gumball2415 #22)
 
 
 
